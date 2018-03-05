@@ -5,6 +5,6 @@
 ## Register Page
 ![Register Page](https://image.ibb.co/j0VYHn/Register_Page.png)
 ## Main Page GIF
-![Main Page GIF](https://media.giphy.com/media/WwZR0SDTkHfvGmBwhg/giphy.gif)
+![Main Page GIF](https://image.ibb.co/bRpccn/Main_Page_GIF.gif)
 ## Auth Page GIF
 ![Auth Page GIF](https://media.giphy.com/media/8bYqsxpkltjUIRe0nj/giphy.gif)
