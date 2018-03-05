@@ -1,5 +1,5 @@
 ## Main Page
-![Main Page](https://drive.google.com/file/d/1h9_AFDR7QkobJ_UXHQAVySC9AoRDFylX/view?usp=sharing)
+![Main Page](https://media.giphy.com/media/WwZR0SDTkHfvGmBwhg/giphy.gif)
 ## Login Page
 
 ## Register Page
